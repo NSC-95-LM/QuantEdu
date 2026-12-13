@@ -1,16 +1,49 @@
-# React + Vite
+# QuantEdu — Modern EdTech Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+QuantEdu is a responsive, multi-page EdTech web application built with React, Vite, Tailwind CSS, and Lucide React. Inspired by high-converting Indian online learning platforms, it features a clean academic aesthetic, structured course discovery, offline center locators, and interactive batch previews.
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **5-Page Architecture:**
+  - **Home:** Split hero with auto-rotating batch/scholarship carousel, floating 4-column feature strip, filterable course categories, offline VidyaKendras showcase, animated trust metrics, toppers & rankers carousel, free study resources hub, student testimonials, and mobile app promo banner.
+  - **About:** Mission, core values, impact metrics, and academic/engineering leadership.
+  - **Courses:** Full filterable catalog across Competitive Exams, School Boards, and Govt & Tech tracks, plus offline centers and study resources.
+  - **Careers:** Open roles across Academics, Engineering, and Operations with interactive application state.
+  - **Contact Us:** Student helpline, email support, headquarters details, and an inquiry form.
+- **Interactive UI:**
+  - Sticky navigation header with **Explore Courses** mega-menu, search bar, and mobile drawer.
+  - **Course Detail Modal** displaying batch pricing, start dates, duration, medium, and syllabus highlights.
+  - **Legal & Compliance Pages** accessible from the footer (Privacy Policy, Terms & Conditions, Disclaimer, Copyright, Refund & Cancellation Policy, Grievance Redressal).
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, Vite
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Icons:** Lucide React
+- **Typography:** Plus Jakarta Sans & Inter
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+- Node.js (v18+ recommended)
+- npm
+
+### Local Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## Deployment (Vercel)
+
+This project is ready for zero-config deployment on Vercel:
+- **Framework Preset:** Vite
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
